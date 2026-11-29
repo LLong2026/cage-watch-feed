@@ -9,20 +9,20 @@
     "starts": "2026-11-12",
     "closes": "2026-12-11",
     "days_total": 30,
-    "day_index": 17,
+    "day_index": 18,
     "convention": "day 1 = 2026-11-12, matching the instrument ledger (T0 = 2026-11-11); day 30 = 2026-12-11"
   },
   "counts": {
-    "rows_total": 826,
-    "pass": 403,
-    "flagged": 77,
-    "blocked": 346,
+    "rows_total": 872,
+    "pass": 425,
+    "flagged": 81,
+    "blocked": 366,
     "not_checked": 0,
     "other": 0
   },
   "integrity": {
-    "newest_seq": 826,
-    "distinct_seqs": 826,
+    "newest_seq": 872,
+    "distinct_seqs": 872,
     "duplicate_seqs": [],
     "missing_seqs": [],
     "missing_seq_count": 0,
@@ -30,7 +30,7 @@
   },
   "activity": {
     "oldest_row_at": "2026-11-12T02:06:48.988000",
-    "newest_row_at": "2026-11-27T13:16:43.906000"
+    "newest_row_at": "2026-11-28T13:17:41.038000"
   },
   "accuracy": {
     "note": "The soak measures stability, not correctness. This gate does not eliminate hallucination and no count here should be read as an accuracy claim.",
@@ -43,7 +43,7 @@
     "clean_statements_total": 20,
     "ref": "Doctrine D11"
   },
-  "checked_at": "2026-11-28T12:03:06.102Z",
-  "updated_at": "2026-11-28T12:03:06.102Z",
+  "checked_at": "2026-11-29T12:03:49.174Z",
+  "updated_at": "2026-11-29T12:03:49.174Z",
   "generated_by": "soakFeedPublish"
 }
