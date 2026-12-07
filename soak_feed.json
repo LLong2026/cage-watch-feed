@@ -2,27 +2,27 @@
   "feed": "TESTARI soak feed - LLM Cage, aggregates only",
   "source": "GateRun ledger, cage/1, app 6af4f91500f74ce4b3d73f71. Counts, dates and sequence integrity only. No reply, context, prompt or message text crosses this boundary.",
   "engine": {
-    "gate_version": "cage/1",
-    "extractor_version": "grammar/1"
+    "gate_version": "cage/1, cage/2, cage/3, cage/4, cage/5, cage/6, cage/7, cage/8, cage/9",
+    "extractor_version": "grammar/1, grammar/2, grammar/3, grammar/4, grammar/5, grammar/6, grammar/7, grammar/8, grammar/9"
   },
   "window": {
     "starts": "2026-11-12",
     "closes": "2026-12-11",
     "days_total": 30,
-    "day_index": 18,
+    "day_index": 26,
     "convention": "day 1 = 2026-11-12, matching the instrument ledger (T0 = 2026-11-11); day 30 = 2026-12-11"
   },
   "counts": {
-    "rows_total": 872,
-    "pass": 425,
-    "flagged": 81,
-    "blocked": 366,
+    "rows_total": 3030,
+    "pass": 1268,
+    "flagged": 258,
+    "blocked": 1496,
     "not_checked": 0,
     "other": 0
   },
   "integrity": {
-    "newest_seq": 872,
-    "distinct_seqs": 872,
+    "newest_seq": 3030,
+    "distinct_seqs": 3030,
     "duplicate_seqs": [],
     "missing_seqs": [],
     "missing_seq_count": 0,
@@ -30,7 +30,7 @@
   },
   "activity": {
     "oldest_row_at": "2026-11-12T02:06:48.988000",
-    "newest_row_at": "2026-11-28T13:17:41.038000"
+    "newest_row_at": "2026-12-07T13:21:46.521000"
   },
   "accuracy": {
     "note": "The soak measures stability, not correctness. This gate does not eliminate hallucination and no count here should be read as an accuracy claim.",
@@ -43,7 +43,7 @@
     "clean_statements_total": 20,
     "ref": "Doctrine D11"
   },
-  "checked_at": "2026-11-29T12:03:49.174Z",
-  "updated_at": "2026-11-29T12:03:49.174Z",
+  "checked_at": "2026-12-07T21:31:58.965Z",
+  "updated_at": "2026-12-07T21:31:58.965Z",
   "generated_by": "soakFeedPublish"
 }
